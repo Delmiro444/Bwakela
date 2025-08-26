@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Título SEO -->
+  <title>Financial Capital - Consultoria Financeira e Gestão de Capital</title>
+
+  <!-- Meta descrição: clara e com palavras-chave -->
+  <meta name="description" content="A Financial Capital oferece soluções em consultoria financeira, gestão de capital e contabilidade para impulsionar o crescimento do seu negócio.">
+
+  <!-- Palavras-chave (opcional) -->
+  <meta name="keywords" content="consultoria financeira, gestão de capital, contabilidade, planejamento financeiro, Financial Capital">
+
+  <!-- Autor -->
+  <meta name="author" content="Financial Capital">
+
+  <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+  <meta property="og:title" content="Financial Capital - Consultoria Financeira e Gestão de Capital">
+  <meta property="og:description" content="Serviços especializados em consultoria financeira, contabilidade e gestão de capital para empresas de todos os portes.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="logo.png"> <!-- Troque pelo link real da sua imagem -->
+  <meta property="og:url" content="https://www.seudominio.com.br">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Financial Capital - Consultoria Financeira">
+  <meta name="twitter:description" content="Impulsione o crescimento do seu negócio com consultoria financeira e gestão de capital.">
+  <meta name="twitter:image" content="logo.png"> <!-- Troque pelo link real da sua imagem -->
+
+  <!-- URL Canônica -->
+  <link rel="canonical" href="https://www.seudominio.com.br" />
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png" />
+</head>
+
+<style>
+  /* Reset */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('back.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    color: #222;
+    line-height: 1.5;
+    padding: 20px;
+  }
+
+  .banner-contabilidade {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  /* Container usa Grid para as duas colunas */
+  .container {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 20px;
+    background: rgba(0, 0, 0, 0.6),rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+  /* Coluna do texto - usa Flexbox pra alinhar conteúdo vertical */
+  .texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+  }
+
+  .texto h2 {
+    margin-bottom: 10px;
+    color: #0d6efd;
+  }
+
+  .texto p {
+    font-size: 1rem;
+    color: #555;
+  }
+
+  /* Coluna da imagem */
+  .imagem img {
+    width: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+  transition: transform 0.6s ease-in-out;
+  animation: pulse 5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+  /* Rodapé com Flexbox para centralizar */
+  footer {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+  }
+
+  /* Media query para telas menores */
+  @media (max-width: 768px) {
+    .container {
+      grid-template-columns: 1fr;
+    }
+
+    .imagem {
+      order: -1; /* imagem aparece antes do texto */
+    }
+  }
+  .form-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  color: #fff;
+  animation: fadeSlideInForm 1s ease forwards;
+}
+
+@keyframes fadeSlideInForm {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-box h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-box label {
+  margin-top: 15px;
+  font-weight: bold;
+  display: block;
+}
+
+.input-group {
+  position: relative;
+  margin-top: 5px;
+}
+
+.input-group i {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #333;
+  z-index: 1;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+  width: 100%;
+  padding: 10px 10px 10px 35px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.8);
+  color: #000;
+  font-size: 1rem;
+  display: block;
+}
+
+.form-box textarea {
+  resize: vertical;
+}
+
+.form-box input[type="submit"] {
+  background: transparent;
+  color: white;
+  margin-top: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  border-radius: 8px;
+  padding-left: 10px;
+}
+
+.form-box input[type="submit"]:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(13, 76, 250, 0.6);
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.checkbox-group input[type="checkbox"] {
+  margin: 0;
+}
+
+.checkbox-group label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-weight: normal;
+}
+
+.checkbox-group a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .banner-contabilidade {
+    padding: 20px;
+  }
+
+  
+}
+
+@media (max-width: 768px) {
+  .form-box {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-box {
+    padding: 20px;
+  }
+
+  .input-group i {
+    left: 8px;
+  }
+
+  .form-box input,
+  .form-box textarea {
+    padding-left: 30px;
+  }
+}
+
+.btn-voltar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+}
+
+.btn-voltar button,
+.btn-voltar .voltar-btn {
+  background-color: #00aaff;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-voltar button:hover,
+.btn-voltar .voltar-btn:hover {
+  background-color: #0077cc;
+  transform: translateY(-2px);
+}
+</style>
+<body>
+
+  <div class="banner-contabilidade">
+
+  <div class="container">
+    <div class="texto">
+      <h2>Nossos critérios</h2>
+      <p style="text-align: justify; color: #ffffff;">
+        Critérios para Participação em Consultoria
+        Para garantir que a Consultoria da Financial Capital Managers seja eficaz e tenha valor real para o seu negócio, estabelecemos estes critérios simples:
+        
+        Não estar legalmente registrado ou formalizado em nenhum país;
+        
+        Ter lido e aceito os termos e condições de consultoria;
+        
+        Ter um representante responsável que possa participar dessas sessões;
+        
+        Informe corretamente a área de atuação e os infratores da sua empresa;
+        
+        Está disponível para reuniões on-line ou presenciais , conforme necessário;
+        
+        Complete o registro com as fórmulas validadas e atualizadas.
+        
+        Mediante solicitação da fórmula, nossa equipe realizará uma análise inicial e entrará em contato com as empresas selecionadas para uma etapa aproximada.
+      </p>
+      
+    </div>
+    <div class="imagem">
+      <img src="fcm.png" alt="Imagem de exemplo"/>
+    </div>
+  </div>
+</div>
+<div class="banner-contabilidade" style="display: flex; justify-content: center; text-align: start; align-items: center; padding: 40px 20px; min-height: 100vh;">
+  <form class="form-box" method="post" action="https://www.freecodecamp.org">
+    <h1>Regista a sua empresa aqui</h1>
+
+    <label for="primeiro">Nome da empresa:</label>
+    <div class="input-group">
+      <i class="fas fa-user"></i>
+      <input id="primeiro" name="primeiro" type="text" placeholder="digita o nome da empresa" required />
+    </div>
+
+    <label for="email">Email:</label>
+    <div class="input-group">
+      <i class="fas fa-envelope"></i>
+      <input id="email" name="email" type="email" placeholder="digita o email" required />
+    </div>
+
+    <label for="bio">Fale um pouco sobre a actividade da sua empresa:</label>
+    <div class="input-group">
+      <i class="fas fa-comment-dots"></i>
+      <textarea id="bio" name="bio" rows="3" placeholder="Me fala sobre á actividade da sua empresa"></textarea>
+    </div>
+
+    <div class="checkbox-group">
+      <label for="termos">
+        <input type="checkbox" id="termos" required />
+        Aceito os <a href="#" target="_blank">termos e condições</a>
+      </label>
+    </div>
+
+    <input type="submit" value="Enviar formulário" />
+  </form>
+  <br>
+</div>
+ <div class="btn-voltar">
+  <button onclick="history.back()"><i class="fas fa-arrow-left"></i> Voltar</button>
+</div>
+<footer class="site-footer">
+  <style>
+    .site-footer {
+      background-color: rgba(0, 0, 0, 0.8);
+      color: #fff;
+      padding: 40px 20px;
+      font-size: 0.95rem;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .footer-column {
+      flex: 1 1 220px;
+      min-width: 200px;
+    }
+
+    .footer-info h3 {
+      color: #00aaff;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .footer-info p {
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    .footer-contact p {
+      margin: 8px 0;
+    }
+
+    .footer-contact i {
+      margin-right: 8px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .footer-social a {
+      color: #00aaff;
+      font-size: 1.4rem;
+      transition: color 0.3s ease;
+    }
+
+    .footer-social a:hover {
+      color: #fff;
+    }
+
+    .footer-links {
+      margin-top: 10px;
+    }
+
+    .footer-links a {
+      display: block;
+      margin: 4px 0;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 0.85rem;
+      color: #ccc;
+    }
+
+    @media (max-width: 768px) {
+      .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .footer-social {
+        justify-content: center;
+      }
+    }
+  </style>
+
+  <div class="footer-content">
+    <!-- Bloco Informações -->
+    <div class="footer-column footer-info">
+      <h3>Financial Capital Managers</h3>
+      <p>Especialistas em:<br> Gestão Financeira<br> Contabilidade<br> Fiscalidade</p>
+    </div>
+
+    <!-- Bloco Contatos -->
+    <div class="footer-column footer-contact">
+      <p>
+        <a href="mailto:financialcapital.managers@gmail.com" style="color: #fff; text-decoration: none;"><i class="fas fa-envelope"></i>
+          financialcapital.managers@gmail.com
+        </a>
+      </p>
+      <p><i class="fas fa-phone"></i> +244 948369525</p>
+      <p><i class="fas fa-phone"></i> +244 994387446</p>
+    </div>
+
+    <!-- Bloco Links Úteis -->
+    <div class="footer-column footer-links">
+      <a href="sobre.html">Sobre</a>
+      <a href="contacto.html">Contato</a>
+      <a href="termo.html">Termos de Uso</a>
+      <a href="privacidade.html">Política de Privacidade</a>
+      <a href="portfolio.html">Portfólio</a>
+    </div>
+     <img src="fcm.png" alt="fcm" style="width: 80px; margin-bottom: 10px;">
+    <!-- Bloco Redes Sociais -->
+    <div class="footer-column">
+      <h3>Redes Sociais</h3>
+      <div class="footer-social">
+        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/30103089/admin/dashboard/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://wa.me/244948369525" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div><data value=""></data>
+
+  <div class="footer-bottom">
+    
+    &copy; 2025 Financial Capital Managers. Todos os direitos reservados.
+  </div>
+</footer>
+
+</body>
+</html>

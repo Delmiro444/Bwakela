@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Financial Capital Managers</title>
+
+  <!-- Fonts e Ícones -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('back.jpeg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 30px 20px;
+      text-align: center;
+      background-color: rgba(0, 0, 0, 0.6);
+      border-bottom: 2px solid #00aaff;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+
+    /* Hero Section */
+    section.hero {
+      padding: 80px 20px;
+    }
+
+    .hero-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      margin-bottom: 20px;
+      max-width: 650px;
+    }
+
+    .hero-image {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+    }
+
+    .hero-image img {
+      width: 90%;
+      max-width: 400px;
+     
+    }
+
+    /* Serviços */
+    section.servicos {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .servicos h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      font-weight: 700;
+      color: #00aaff;
+    }
+
+    .servicos ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 auto;
+      max-width: 600px;
+      text-align: left;
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    .servicos li {
+      margin-bottom: 12px;
+    }
+
+    .btn-voltar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+}
+
+.btn-voltar button,
+.btn-voltar .voltar-btn {
+  background-color: #00aaff;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-voltar button:hover,
+.btn-voltar .voltar-btn:hover {
+  background-color: #0077cc;
+  transform: translateY(-2px);
+}
+
+    /* Footer */
+    footer {
+      background-color: rgba(0, 0, 0, 0.8);
+      color: #fff;
+      padding: 60px 20px 30px;
+      font-size: 0.95rem;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .footer-column {
+      flex: 1 1 220px;
+      min-width: 200px;
+    }
+
+    .footer-column h3 {
+      color: #00aaff;
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+    }
+
+    .footer-info p {
+      text-align: justify;
+    }
+
+    .footer-contact p {
+      margin: 8px 0;
+    }
+
+    .footer-contact i {
+      margin-right: 8px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .footer-social a {
+      color: #00aaff;
+      font-size: 1.4rem;
+      transition: color 0.3s ease;
+    }
+
+    .footer-social a:hover {
+      color: #fff;
+    }
+
+    .footer-links a {
+      display: block;
+      margin: 6px 0;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.85rem;
+      color: #ccc;
+    }
+
+    @media (max-width: 768px) {
+      .hero-container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .footer-content {
+        flex-direction: column;
+        text-align: center;
+      }
+      .footer-social {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1><i class="fas fa-briefcase"></i> Nossos Serviços</h1>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <p>
+          Oferecemos <strong>soluções financeiras de alto padrão</strong>, com foco em 
+          <strong>eficiência</strong>, <strong>rentabilidade</strong> e 
+          <strong>gestão estratégica de recursos</strong>. Nossa equipe alia 
+          <strong>competência técnica</strong> e <strong>profissionalismo</strong> 
+          para gerar valor real aos negócios de nossos clientes.
+        </p>
+      </div>
+      <div class="hero-image">
+        <img src="img.jpeg" alt="Imagem institucional">
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section class="servicos">
+    <h2>Serviços voltados para as principais áreas de desenvolvimento</h2>
+    <ul>
+      <li>✔ Avaliação de Empresas</li>
+      <li>✔ Análise e Gestão de Investimentos</li>
+      <li>✔ Controle Financeiro</li>
+      <li>✔ Contabilidade Empresarial</li>
+      <li>✔ Fiscalidade Tributária</li>
+      <li>✔ Contabilidade e Gestão Estratégica de Custo</li>
+      <li>✔ Reporte e Análise Financeira</li>
+      <li>✔ Constituição de Empresas</li>
+      <li>✔ Controlo de Gestão</li>
+    </ul>
+   
+</div>
+ <br>
+    <br>
+    <div class="btn-voltar">
+  <a href="index.html" class="voltar-btn"><i class="fas fa-arrow-left"></i> Voltar</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-column footer-info">
+        <h3>Financial Capital Managers</h3>
+        <p>Especialistas em: Gestão Financeira, Contabilidade e Fiscalidade.</p>
+      </div>
+
+      <div class="footer-column footer-contact">
+        <p><a href="mailto:financialcapital.managers@gmail.com" style="color: #fff; text-decoration: none;"><i class="fas fa-envelope"></i> financialcapital.managers@gmail.com</a></p>
+        <p><i class="fas fa-phone"></i> +244 948369525</p>
+        <p><i class="fas fa-phone"></i> +244 994387446</p>
+      </div>
+
+      <div class="footer-column footer-links">
+        <h3>Links Úteis</h3>
+        <a href="sobre.html">Sobre</a>
+        <a href="contacto.html">Contato</a>
+        <a href="termo.html">Termos de Uso</a>
+        <a href="privacidade.html">Política de Privacidade</a>
+        <a href="portfolio.html">Portfólio</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Redes Sociais</h3>
+        <div class="footer-social">
+          <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/company/30103089/admin/dashboard/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://wa.me/244948369525" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2025 Financial Capital Managers. Todos os direitos reservados.
+    </div>
+  </footer>
+</body>
+</html>
